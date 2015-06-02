@@ -24,12 +24,17 @@ Release branches need not be created until the first bugfix is committed.
 
 ## Review policy
 
-Minor changes by developers with permission  be pushed directly to the main repositories.
+Minor changes by developers with permission may be pushed directly to the main repositories.
 Significant or contentious changes (ie. API breaks) should be posted for review prior to being
 included in the main repositories.
 Review through github pull requests in the preferred mechanism.
 
 See the project wide list of [open pull requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+user%3Aepics-base).
+
+The threshold to trigger "formal" review is at the discretion of developers.
+Consideration should be given to the effects of the change.
+Changes which are significantly disruptive (ie. API breaks), or which carry a higher risk of bugs,
+are good candidates for review.
 
 ## Issues
 
