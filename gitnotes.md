@@ -4,7 +4,7 @@ The main/official repositories under the [epics-base github group](https://githu
 Development is done outside of the official repositories.
 
 It is suggested to use the [github fork process](https://help.github.com/articles/fork-a-repo/)
-for work in progress.
+to create a personal repository to hold work in progress.
 Either as a prelude to [creating a pull request](https://help.github.com/articles/using-pull-requests/),
 or to work with others
 [as collaborators](https://help.github.com/articles/permission-levels-for-a-user-account-repository/).
@@ -16,8 +16,21 @@ for that repository.
 ## Branch and Tag names
 
 In the main/official repository the focus of active development is the "default" branch.
-Releases are marked by tags with the release number seperated by dots (ie "4.0.1").
+Releases are marked by tags with the release number separated by dots (ie "4.0.1").
 Bugfix/patch releases are made on branches named for the series ("release/<series>").
 For example, "release/4.0" would contain bugfixes in the 4.0.X series.
 
 Release branches need not be created until the first bugfix is committed.
+
+## Review policy
+
+Minor changes by developers with permission  be pushed directly to the main repositories.
+Significant or contentious changes (ie. API breaks) should be posted for review prior to being
+included in the main repositories.
+Review through github pull requests in the preferred mechanism.
+
+See the project wide list of [open pull requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+user%3Aepics-base).
+
+## Issues
+
+See the project wide list of [open issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aepics-base).
