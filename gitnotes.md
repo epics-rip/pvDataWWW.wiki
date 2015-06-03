@@ -16,11 +16,13 @@ for that repository.
 ## Branch and Tag names
 
 In the main/official repository the focus of active development is the "default" branch.
-Releases are marked by tags with the release number separated by dots (ie "4.0.1").
-Bugfix/patch releases are made on branches named for the series ("release/<series>").
-For example, "release/4.0" would contain bugfixes in the 4.0.X series.
+Releasing is done on branches named for the series ("release/<series>").
+For example, "release/4.0" would contain all releases (pre-releases, release-candidates, final release, bugfix and patch releases) in the 4.0.X series.
 
-Release branches need not be created until the first bugfix is committed.
+Releases are marked by tags with the release number separated by dots, possibly followed by a pre-release tag (e.g. "4.0.1", "4.1.0-rc1").
+Bugfix/patch releases are made on the release branch for the series.
+
+Release branches are created at code freeze, when the release process begins with the preparation of the first pre-release of the series.
 
 ## Review policy
 
