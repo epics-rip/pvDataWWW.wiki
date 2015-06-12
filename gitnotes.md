@@ -15,8 +15,7 @@ for that repository.
 
 ## Branch and Tag names
 
-In the main/official repository the focus of active development is the branch called "default".  
-_Note: This is not the branch called "master" that git (and many tools) default to._
+In the main/official repository the focus of active development is the branch called "master".
 
 Releasing is done on branches named for the series ("release/<series>").
 For example, "release/4.0" would contain all releases (pre-releases, release-candidates, final release, bugfix and patch releases) in the 4.0.X series.
